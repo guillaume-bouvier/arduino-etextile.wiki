@@ -23,4 +23,4 @@
 ![Electrical Diagram](https://github.com/gubouvier/arduino-etextile/blob/main/robe_noel_phi_2022_final/documentation/Robe_Noel_PHI_2022.drawio.png)
 
 ## Result
-- [![Final](http://img.youtube.com/vi/JvKdhaGP-s0/0.jpg)](http://www.youtube.com/watch?v=JvKdhaGP-s0)
+[![Final](http://img.youtube.com/vi/JvKdhaGP-s0/0.jpg)](http://www.youtube.com/watch?v=JvKdhaGP-s0)
